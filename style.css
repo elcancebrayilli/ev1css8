@@ -1,0 +1,101 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.list-1{
+    display: flex;
+    list-style: none;
+    width: 100vw;
+    height: 100vh;
+    justify-content: space-around;
+    margin: 25px auto;
+    font-size: 40px;
+    background-image: url(./image/TopGear\ -\ Drives\ -\ Mercedes\ 300e\ vs\ BMW\ 330e\ -\ 040.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    
+   
+}
+
+li{list-style: none;}
+
+.dropdown{
+    /* background-color: aquamarine; */
+    position: relative;
+}
+
+.dropdown-menu{
+    background-color: brown;
+    position:absolute;
+    /* display: none; */
+    left: 0;
+    transition-duration: 0.5s;
+    opacity: 0;
+    visibility: hidden;
+}
+.dropdown:hover .dropdown-menu{
+    /* display: block; */
+    visibility: visible;
+    opacity: 1;
+}
+.dropdown-1{
+    background-color: blue;
+position: relative;
+}
+.dropdown-menu-1{
+    background-color: crimson;
+    position: absolute;
+    /* display: none; */
+    visibility: hidden;
+    left: 100px;
+    transition-duration: 0.5s;
+    opacity: 0;
+    
+}
+.dropdown-1:hover .dropdown-menu-1{
+    /* display: block; */
+    opacity: 1;
+    visibility: visible;
+}
+.dropdown-2{
+    /* background-color: yellowgreen; */
+position: relative;
+
+}
+.dropdown-menu-2{
+    background-color: blueviolet;
+    position: absolute;
+    /* display: none; */
+    transition-duration: 0.5s;
+    opacity: 0;
+    visibility: hidden;
+
+}
+.dropdown-2:hover .dropdown-menu-2{
+    /* display: block; */
+    opacity: 1;
+    visibility: visible;
+}
+.dropdown-3{
+    background-color: darkmagenta;
+    position: relative;
+}
+    
+.dropdown-menu-3{
+    background-color: springgreen;
+    position: absolute;
+    left: 50px;
+    /* display: none; */
+    transition-duration: 0.5s;
+    opacity: 0;
+    visibility: hidden;
+
+}
+
+.dropdown-3:hover .dropdown-menu-3{
+    /* display: block; */
+    visibility: visible;
+    opacity: 1;
+}
